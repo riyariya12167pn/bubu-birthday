@@ -1,15 +1,16 @@
 /* ===== EDIT HERE ===== */
 const CONFIG={
   name:"Bubu", from:"Pranati",
-  sub:"Today is all about you. Dudu made you a tiny world 🎂",
+  sub:"Today is all about you. Your bubu made you a tiny world 🎂",
   letter:[
-    "Happy birthday, {name}!",
+    "Happy birthday Love,my {name}!",
     "I wanted to make something as cute as you are, so here is a little place just for you.",
     "Thank you for every smile, every silly moment and for being so easy to love. You make my ordinary days feel soft and warm.",
     "I hope this year is full of good food, good news and lots of cuddles. I promise to keep making memories with you.",
+    "I love you, Moi Love.",
     "No matter what, I'll always be on your side."
   ],
-  signature:"Forever your Dudu,\n{from} 💕",
+  signature:"Forever your Bubu,\n{from} 💕",
   // Optional: your own songs. Put the file next to this page, or paste a URL.
   songs:[
     {title:"Happy Birthday tune 🎂", tune:true},
@@ -61,14 +62,14 @@ $('#mute').onclick=()=>setMusic(!musicOn);
 
 /* ===== EDIT YOUR FLASH CARDS HERE (emoji, feeling, your message) ===== */
 const CARDS=[
-  ["😊","When you're happy","Seeing you smile is my favourite thing in the whole world."],
-  ["😢","When you're sad","Come here. I'm right beside you, and we'll get through it together."],
-  ["😤","When you're angry","Take a deep breath. I love you even when you're grumpy."],
-  ["😴","When you're tired","Rest, my love. You've done enough today. Sleep well."],
-  ["🥺","When you miss me","I'm missing you too. Close your eyes, I'm hugging you right now."],
+  ["😊","When you're happy","Seeing you smile and giggle like khekhekhe is my favourite thing in the whole world."],
+  ["😢","When you're sad","Come here. I'm right beside you,always baba and we'll get through it together."],
+  ["😤","When you're angry","Take a deep breath. I love you even when you're grumpy, hehe cutie bubu."],
+  ["😴","When you're tired","Rest, my love. You've done enough today. Sleep well. Baad me Kam kr liyo"],
+  ["🥺","When you miss me","I'm missing you too. Close your eyes, Imagine I'm hugging you right now and always."],
   ["😅","When you're stressed","You are stronger than you think. I believe in you."],
-  ["🤣","When you need a laugh","Remember our silliest moment. Yes, that one. 😂"],
-  ["🥰","When you need love","You are loved, always, more than you know."]
+  ["🤣","When you need a laugh","Remember our silliest moment. Yes, that one...how u ragebait me.. mere pagleee.. 😂"],
+  ["🥰","When you need love","You are loved, always, more than you know. And I will be there always loving you so never think you are alone bubu"]
 ];
 $('#cards').innerHTML=CARDS.map(c=>`<button class="fc"><div class="in"><div class="f"><span>${c[0]}</span>${c[1]}</div><div class="b">${c[2]}</div></div></button>`).join('');
 document.querySelectorAll('.fc').forEach(b=>b.onclick=()=>{b.classList.toggle('open');if(b.classList.contains('open'))party(6)});
