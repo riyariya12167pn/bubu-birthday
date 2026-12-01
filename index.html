@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy Birthday Bubu</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="gate"><div class="pair"><svg><use href="#panda"/></svg><svg><use href="#bear"/></svg></div><h2>A birthday surprise is waiting 🎂</h2><button>Tap to open</button></div>
+<button id="mute" aria-label="Toggle music">🔇</button>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="panda" viewBox="0 0 120 120"><circle cx="28" cy="26" r="16" fill="#3a2a26"/><circle cx="92" cy="26" r="16" fill="#3a2a26"/><circle cx="60" cy="66" r="46" fill="#fff" stroke="#3a2a26" stroke-width="3"/><ellipse cx="42" cy="62" rx="10" ry="13" fill="#3a2a26" transform="rotate(20 42 62)"/><ellipse cx="78" cy="62" rx="10" ry="13" fill="#3a2a26" transform="rotate(-20 78 62)"/><circle cx="43" cy="60" r="3.5" fill="#fff"/><circle cx="77" cy="60" r="3.5" fill="#fff"/><ellipse cx="60" cy="76" rx="6" ry="4.5" fill="#3a2a26"/><path d="M52 84q8 8 16 0" fill="none" stroke="#3a2a26" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="80" r="7" fill="#ffb3c4" opacity=".8"/><circle cx="88" cy="80" r="7" fill="#ffb3c4" opacity=".8"/></symbol>
+<symbol id="bear" viewBox="0 0 120 120"><circle cx="28" cy="26" r="16" fill="#b98560" stroke="#7a5240" stroke-width="3"/><circle cx="92" cy="26" r="16" fill="#b98560" stroke="#7a5240" stroke-width="3"/><circle cx="60" cy="66" r="46" fill="#c99670" stroke="#7a5240" stroke-width="3"/><ellipse cx="60" cy="80" rx="20" ry="15" fill="#f6dcc2"/><circle cx="43" cy="58" r="5" fill="#3a2a26"/><circle cx="77" cy="58" r="5" fill="#3a2a26"/><circle cx="44.5" cy="56.5" r="1.8" fill="#fff"/><circle cx="78.5" cy="56.5" r="1.8" fill="#fff"/><ellipse cx="60" cy="74" rx="6" ry="4.5" fill="#3a2a26"/><path d="M52 83q8 8 16 0" fill="none" stroke="#3a2a26" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="76" r="7" fill="#ffb3c4" opacity=".8"/><circle cx="90" cy="76" r="7" fill="#ffb3c4" opacity=".8"/></symbol>
+</defs></svg>
+
+<div id="p1">
+<header>
+  <div class="pair"><svg><use href="#panda"/></svg><svg><use href="#bear"/></svg></div>
+  <h1 id="title"></h1>
+  <p id="sub"></p>
+</header>
+
+<section style="display:none">
+  <h2>Birthday songs 🎶</h2>
+  <div class="songs" id="songs"></div>
+</section>
+
+<section>
+  <h2>A letter for you 💌</h2>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the letter">💌<div style="font:600 1rem Quicksand">tap to open</div></div>
+  <article class="card letter" id="letter"></article>
+</section>
+
+<section>
+  <h2>Catch the love! 🧺</h2>
+  <p>Slide to move the basket. Catch hearts 💖 and cakes 🎂. Dodge broccoli 🥦!</p>
+  <div class="hud"><span>Score: <b id="score">0</b></span><span>Best: <b id="best">0</b></span><span>Time: <b id="time">60</b></span></div>
+  <canvas id="game" width="300" height="400"></canvas>
+  <button id="play">Start game</button>
+  <p id="msg" style="font-size:1.2rem;font-weight:700"></p>
+  <button id="next" class="hidden">Next page 💌</button>
+</section>
+</div>
+
+<div id="p2" class="hidden">
+<section>
+  <h2>Open when you feel… 💗</h2>
+  <p>Tap a card to flip it.</p>
+  <div class="cards" id="cards"></div>
+  <button id="back">Back to the game</button>
+</section>
+</div>
+
+<script src="script.js"></script></body></html>
